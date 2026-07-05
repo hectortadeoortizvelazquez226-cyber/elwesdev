@@ -1,0 +1,6 @@
+{
+  "name": "Space Impostor",
+  "description": "Un videojuego completo en 2D inspirado en Among Us, con multijugador LAN/WiFi, bots inteligentes (NPC), dos mapas (Polus y Airship) y la clásica tarea de cables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
